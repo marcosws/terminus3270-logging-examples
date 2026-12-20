@@ -1,0 +1,1338 @@
+2026-12-20 14:23:22.972 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Initializing s3270 session
+2026-12-20 14:23:22.973 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Initializing S3270Emulator with provided session, Emulator Mode: HEADLESS_MODE
+2026-12-20 14:23:22.974 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Retrieving the current S3270Session
+2026-12-20 14:23:22.974 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Connecting to s3270 session at fake:23
+2026-12-20 14:23:22.974 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: connect(fake:23)
+2026-12-20 14:23:22.974 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.974 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.975 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.975 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.975 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.975 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.975 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.975 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid:                                                                
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.975 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending text 'TESTE' to field 'Userid:' identified by label
+2026-12-20 14:23:22.976 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.976 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.976 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.976 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.976 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.976 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.976 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid:                                                                
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.976 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding position of field 'Userid:' in the screen
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Moving cursor to position (row: 5, col: 18) and sending text 'TESTE'
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Moving cursor to position (row: 4, col: 17)
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: MoveCursor(4,17)
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.977 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid:                                                                
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.977 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending text 'TESTE' at the current cursor position
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: String("TESTE")
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.978 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid: TESTE                                                          
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Moving cursor to the next editable field using Tab()
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Tab()
+2026-12-20 14:23:22.978 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.979 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid: TESTE                                                          
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending text '1234' to field 'Password:' identified by label
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.979 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.980 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid: TESTE                                                          
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.980 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding position of field 'Password:' in the screen
+2026-12-20 14:23:22.980 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Moving cursor to position (row: 6, col: 20) and sending text '1234'
+2026-12-20 14:23:22.980 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Moving cursor to position (row: 5, col: 19)
+2026-12-20 14:23:22.980 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: MoveCursor(5,19)
+2026-12-20 14:23:22.980 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.980 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.980 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.981 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.981 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid: TESTE                                                          
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.981 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending text '1234' at the current cursor position
+2026-12-20 14:23:22.981 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: String("1234")
+2026-12-20 14:23:22.981 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.981 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.981 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.981 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.982 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid: TESTE                                                          
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.982 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.982 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.982 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.982 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.982 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.982 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.983 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid: TESTE                                                          
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:22.983 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Pressing the Enter key using Enter()
+2026-12-20 14:23:22.983 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Enter
+2026-12-20 14:23:22.983 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.983 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.983 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.983 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.983 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.983 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.984 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen before field '- SALDO' with size 3
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.984 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.985 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding start position of text '- SALDO' in the screen
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen starting from position (row: 5, col: 10) with size 3
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.985 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.986 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.986 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.986 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.986 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.986 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.986 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.986 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.987 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.987 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending text '1' to field 'Opcao ==>' identified by label
+2026-12-20 14:23:22.987 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.987 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.987 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.987 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.987 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.987 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.988 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding position of field 'Opcao ==>' in the screen
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Moving cursor to position (row: 15, col: 20) and sending text '1'
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Moving cursor to position (row: 14, col: 19)
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: MoveCursor(14,19)
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.988 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.988 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending text '1' at the current cursor position
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: String("1")
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.989 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==> 1                                                            
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.989 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.990 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==> 1                                                            
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Pressing the Enter key using Enter()
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Enter
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.990 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.991 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.991 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen starting from position (row: 2, col: 26) with size 17
+2026-12-20 14:23:22.991 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.991 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.991 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.991 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.991 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.991 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.991 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.992 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen based on field 'Conta:' with size 20
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.992 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.993 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding start position of text 'Conta:' in the screen
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen starting from position (row: 4, col: 18) with size 20
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.993 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.994 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.994 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen based on field 'Titular:' with size 20
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.994 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.995 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding start position of text 'Titular:' in the screen
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen starting from position (row: 5, col: 20) with size 20
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.995 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.996 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.996 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.996 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.996 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.996 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.996 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen based on field 'Saldo atual:' with size 20
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.997 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding start position of text 'Saldo atual:' in the screen
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen starting from position (row: 6, col: 24) with size 20
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.997 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.998 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.998 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen based on field 'Limite:' with size 20
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.998 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.999 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding start position of text 'Limite:' in the screen
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen starting from position (row: 7, col: 19) with size 20
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:22.999 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.000 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:23.000 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.000 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.000 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.000 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:23.000 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen based on field 'Status:' with size 20
+2026-12-20 14:23:23.000 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.001 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Finding start position of text 'Status:' in the screen
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting text from the screen starting from position (row: 8, col: 19) with size 20
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:23.001 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.002 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.002 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.002 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.002 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.002 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:23.002 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.002 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.002 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.003 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:23.003 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:23.003 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.003 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.003 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.003 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.003 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.003 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - CONSULTA DE SALDO                                                    
+                         CONSULTA DE SALDO                                       
+                                                                                 
+          Conta: 000123-4                                                        
+          Titular: CLIENTE TESTE                                                 
+          Saldo atual: R$ 1.234,56                                               
+          Limite: R$ 5.000,00                                                    
+          Status: ATIVO                                                          
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=VOLTAR  ENTER=MENU                                                         
+                                                                                 
+
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Pressing the PF3 key using PF(3)
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: PF(3)
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.004 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.004 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.005 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 - MENU PRINCIPAL                                                       
+                         MENU PRINCIPAL                                          
+          Usuario: TESTE                                                         
+                                                                                 
+          1 - SALDO                                                              
+          2 - CADASTRO                                                           
+          3 - RELATORIO (LENTO)                                                  
+          4 - VALIDACAO CAMPOS (R/L/T/B)                                         
+          5 - TABELA CLIENTES                                                    
+          6 - EXTRATO                                                            
+          7 - TRANSFERENCIA                                                      
+          8 - CAMPOS COM NOMES REPETIDOS                                         
+          9 - TESTE TECLAS (UP/DOWN/LEFT/RIGHT)                                  
+          10 - SAIR                                                              
+          Opcao ==>                                                              
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  ENTER=CONFIRMA  PF3=LOGIN                                                      
+                                                                                 
+
+2026-12-20 14:23:23.005 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Pressing the PF3 key using PF(3)
+2026-12-20 14:23:23.005 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: PF(3)
+2026-12-20 14:23:23.005 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.005 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.005 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.005 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.005 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid:                                                                
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:23.005 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host with retry mechanism
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Getting ASCII screen from the host without retry mechanism
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Ascii()
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.006 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Current screen:
+ FAKE3270 v2.1 - SIMULADOR MAINFRAME                                             
+                         *** BANCO FAKE - MAINFRAME ***                          
+                    Ambiente de Testes Integracao                                
+                                                                                 
+          Userid:                                                                
+          Password:                                                              
+                                                                                 
+          Dica: TESTE/1234  BLOQUEADO/1234  INATIVO/1234                         
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+                                                                                 
+  PF3=SAIR                                                                       
+                                                                                 
+
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Pausing script execution
+2026-12-20 14:23:23.006 [main] WARN  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - pauseScript() was called without a viewer; continuing execution
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Retrieving the current S3270Session
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Disconnecting s3270 session
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Disconnect
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Retrieving the current S3270Session
+2026-12-20 14:23:23.006 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Quitting s3270 session
+2026-12-20 14:23:23.007 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Sending command to s3270 session: Quit
+2026-12-20 14:23:23.007 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Checking s3270 session state
+2026-12-20 14:23:23.007 [main] DEBUG com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - S3270 stream closed after Quit (expected)
+2026-12-20 14:23:23.007 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Closing s3270 session
+2026-12-20 14:23:23.007 [main] INFO  com.github.marcosws.terminus3270logexamples.scenarios.CheckBalanceWithLog4j2 - Shutting down executor service
