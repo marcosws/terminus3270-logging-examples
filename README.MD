@@ -31,10 +31,9 @@ Conforme definido em [`pom.xml`](pom.xml):
 | **SLF4J API** | `org.slf4j` | `slf4j-api` | `2.0.20` | Fachada de logging |
 | **Logback Classic** | `ch.qos.logback` | `logback-classic` | `1.5.38` | Implementação do SLF4J |
 | **Log4j 2 Core** | `org.apache.logging.log4j` | `log4j-core` | `2.26.1` | Implementação do Apache Log4j 2 |
-| **JUnit** *(test)* | `junit` | `junit` | `3.8.1` | Testes unitários gerados pelo arquétipo Maven |
 
 **Pré-requisitos:**
-- **Java 9+** (o código utiliza `List.of(...)` e `Map.of(...)` em `CheckBalance.java`)
+- **Java 11**
 - **Apache Maven** (ou IDE com suporte a Maven, como Eclipse / IntelliJ)
 - Sistema operacional **Linux**, **macOS** ou **Windows** (o projeto inclui os binários do `fakes3270` para `linux-x64` e `windows-x64`)
 
@@ -225,6 +224,6 @@ Como o nível configurado para o pacote do projeto é `DEBUG`, o conteúdo compl
 
 - **`ConfigFakeS3270`**: tenta carregar o binário do `fakes3270` pelo classpath e, caso não encontre, faz fallback para `src/main/resources/fakes3270/bin/...`. Em sistemas Unix (Linux/macOS), concede permissão de execução ao arquivo copiado para o diretório temporário.
 - **Uso em macOS**: em `ConfigFakeS3270.java`, sistemas `mac` atualmente apontam para o binário `linux-x64/fakes3270`.
-- **Nível de linguagem**: o arquivo `.settings/org.eclipse.jdt.core.prefs` do Eclipse está configurado para Java `1.8`, mas `CheckBalance.java` utiliza `List.of(...)` e `Map.of(...)` (introduzidos no Java 9). Utilize um JDK 9 ou superior ao compilar/executar.
+- **Nível de linguagem**: o arquivo `.settings/org.eclipse.jdt.core.prefs` do Eclipse está configurado para Java `1.8`, mas `CheckBalance.java` utiliza `List.of(...)` e `Map.of(...)`. Utilize um JDK 11 ao compilar/executar.
 - **Método `error(message, throwable, args)`**: em `Slf4jTerminusLogger` e `Log4j2TerminusLogger`, quando `throwable` não é nulo, a chamada atual repassa apenas `message` e `throwable` ao logger subjacente, sem interpolar `args`.
 - **Nome da classe SLF4J**: a classe do cenário está nomeada como `ChechBalanceWithSlf4j` (mantida conforme o código-fonte).
